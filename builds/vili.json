@@ -1,18 +1,16 @@
 {
   "response": [
     {
-      "maintainer": "swiitchOFF",
+      "maintainer": "kxshik",
       "oem": "Xiaomi",
       "device": "vili",
-      "filename": "Lunaris-AOSP-vili-OFFICIAL-3.13-GMS-2026120208.zip",
-      "download": "https://sourceforge.net/projects/ghosuto/files/vili/Lunaris-AOSP-vili-OFFICIAL-3.13-GMS-2026120208.zip/download",
-      "timestamp": 1796201268,
-      "md5": "e4d795c0dd97e21db9cbbd90a478d003",
-      "sha256": "2bf6d8106d764f101c69645df744fbeb7594acea6160a68a0463b16c9c3f299f",
-      "size": 2843621318,
+      "filename": "Lunaris-AOSP-vili-Community-3.13-GMS-2026120705.zip",
+      "download": "https://ferrari.serverhive.in/ksxhik/Lunaris-AOSP-vili-Community-3.13-GMS-2026120705.zip",
+      "timestamp": 1796619689,
+      "md5": "",
+      "sha256": "",
+      "size": 2980537878,
       "version": "3.13",
-      "os_patch_level": "2026-11-01",
-      "os_sdk_level": 36,
       "buildtype": "user",
       "forum": "",
       "gapps": "",
@@ -20,11 +18,11 @@
       "modem": "",
       "bootloader": "",
       "recovery": "",
-      "paypal": "https://buymeacoffee.com/iamswiitchoff",
-      "telegram": "https://t.me/newopensource",
-      "dt": "https://github.com/Spanish-or-Vanish/device_xiaomi_vili",
-      "common-dt": "https://github.com/Spanish-or-Vanish/android_device_xiaomi_sm8350-common",
-      "kernel": "https://github.com/Spanish-or-Vanish/kernel_xiaomi_sm8350"
+      "paypal": "",
+      "telegram": "",
+      "dt": "https://github.com/croms-vili/android_device_xiaomi_vili",
+      "common-dt": "https://github.com/croms-vili/android_device_xiaomi_sm8350-common",
+      "kernel": "https://github.com/croms-vili/android_kernel_xiaomi_sm8350"
     }
   ]
 }
